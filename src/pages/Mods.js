@@ -24,7 +24,7 @@ function Mods() {
                 </div>
                 <div className='mod'>
                     <h3 className="center">Hibernating</h3>
-                    <img src="./src/assets/mods/Hibernating.png" height="50px" title="This team is sleeping..."></img>
+                    <img src="src/assets/mods/Hibernating.png" height="50px" title="This team is sleeping..."></img>
                     <p className="center">Hibernating teams are resting for the season.
                     <br/>Hibernating teams play much worse.</p>
                 </div>
