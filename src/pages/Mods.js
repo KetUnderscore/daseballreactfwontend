@@ -30,13 +30,13 @@ function Mods() {
                 </div>
                 <div className='mod'>
                     <h3 className="center">Stoic</h3>
-                    <img src="https://i.imgur.com/rgHwnlY" height="50px" title="This team is calm."></img>
+                    <img src="/site_images/mods/Stoic.png" height="50px" title="This team is calm."></img>
                     <p className="center">Stoic teams are unbothered.
                     <br/>Stoic teams have maximum vibes this season.</p>
                 </div>
                 <div className='mod'>
                     <h3 className="center">Demonic</h3>
-                    <img src="https://i.imgur.com/Zwt6RQ7" height="50px" title="This team is demonic!"></img>
+                    <img src="/site_images/mods/Demonic.png" height="50px" title="This team is demonic!"></img>
                     <p className="center">Demonic teams are possesed this season.
                     <br/>Players on demonic teams play 100% better.
                     <br/>When demonic teams lose their fans get 100 coins.</p>
@@ -48,7 +48,7 @@ function Mods() {
                 </div>
                 <div className='mod'>
                     <h3 className="center">Comeback</h3>
-                    <img src="https://i.imgur.com/QpVKakn" height="50px" title="This team is having a comeback!"></img>
+                    <img src="public/site_images/mods/Comeback.png" height="50px" title="This team is having a comeback!"></img>
                     <p className="center">Comeback teams play better for every three games they've lost.</p>
                 </div>
                 <div className='mod'>
