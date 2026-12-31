@@ -199,11 +199,11 @@ function Team() {
                                         
                                         { item.modName === "Stable" ? <img src="https://i.imgur.com/TWKgRZQ.png" height="30px" title="This team is stable. Safe from Shuffle and Waves."></img> : '' }
                                         { item.modName === "Witness Protection" ? <img src="https://i.imgur.com/pclDlgi.png" height="30px" title="This team is protected. Safe from The Witness."></img> : '' }
-                                        { item.modName === "Hibernating" ? <img src="https://imgur.com/5epVtd4" height="30px" title="This team is sleeping..."></img> : '' }
-                                        { item.modName === "Stoic" ? <img src="https://imgur.com/rgHwnlY" height="30px" title="This team is calm."></img> : '' }
-                                        { item.modName === "Demonic" ? <img src="https://imgur.com/Zwt6RQ7" height="30px" title="This team is demonic!"></img> : '' }
+                                        { item.modName === "Hibernating" ? <img src="https://i.imgur.com/5epVtd4" height="30px" title="This team is sleeping..."></img> : '' }
+                                        { item.modName === "Stoic" ? <img src="https://i.imgur.com/rgHwnlY" height="30px" title="This team is calm."></img> : '' }
+                                        { item.modName === "Demonic" ? <img src="https://i.imgur.com/Zwt6RQ7" height="30px" title="This team is demonic!"></img> : '' }
                                         { item.modName === "Worm Tamer" ? <img src="https://i.imgur.com/gRI6tTp.png" height="30px" title="This team likes the Worms."></img> : '' }
-                                        { item.modName === "Comeback" ? <img src="https://imgur.com/QpVKakn" height="30px" title="This team is having a comeback!"></img> : '' }
+                                        { item.modName === "Comeback" ? <img src="https://i.imgur.com/QpVKakn" height="30px" title="This team is having a comeback!"></img> : '' }
                                         { item.modName === "Sunspotting" ? <img src="https://i.imgur.com/paSBr57.png" height="30px" title="This team is spotting the Sun."></img> : '' }
                                         { item.modName === "Nullspotting" ? <img src="https://i.imgur.com/xgFVMnL.png" height="30px" title="This team is spotting the Null."></img> : '' }
                                         { item.modName === "Wavey" ? <img src="https://i.imgur.com/MmKiNb3.png" height="30px" title="This team is riding the wave."></img> : '' }
@@ -223,7 +223,7 @@ function Team() {
                                         { item.modName === "Trapped" ? <img src="https://i.imgur.com/AiC1xek.png" height="30px" title="This team has trapped their home."></img> : '' }
                                         { item.modName === "Vibing" ? <img src="https://i.imgur.com/2StV7YX.png" height="30px" title="This teams vibes are wild."></img> : '' }
                                         { item.modName === "Seasoned" ? <img src="https://i.imgur.com/KxZwfCp.png" height="30px" title="This team is being seasoned."></img> : '' }
-                                        { item.modName === "Demonic" ? <img src="https://imgur.com/Zwt6RQ7" height="30px" title="This team is demonic."></img> : '' }
+                                        { item.modName === "Demonic" ? <img src="https://i.imgur.com/Zwt6RQ7" height="30px" title="This team is demonic."></img> : '' }
                                     </span>
                                 )}) 
                             }
