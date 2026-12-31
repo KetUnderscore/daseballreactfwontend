@@ -48,7 +48,7 @@ function Mods() {
                 </div>
                 <div className='mod'>
                     <h3 className="center">Comeback</h3>
-                    <img src="public/site_images/mods/Comeback.png" height="50px" title="This team is having a comeback!"></img>
+                    <img src="/site_images/mods/Comeback.png" height="50px" title="This team is having a comeback!"></img>
                     <p className="center">Comeback teams play better for every three games they've lost.</p>
                 </div>
                 <div className='mod'>
